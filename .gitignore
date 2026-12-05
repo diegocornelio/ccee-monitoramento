@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Bancos e arquivos grandes de dados locais
+*.db
+*.sqlite
+*.sqlite3
+data/raw/*.csv
+data/raw/*.zip
+
+# Power BI temporários e cache
+*.pbix.backup
+.pbi/
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.guarda-permitido
