@@ -6,11 +6,14 @@ venv/
 .env
 
 # Bancos e arquivos grandes de dados locais
+data/raw/
+data/staging/
+*.parquet
+*.xlsx
 *.db
 *.sqlite
 *.sqlite3
-data/raw/*.csv
-data/raw/*.zip
+.pytest_cache/
 
 # Power BI temporários e cache
 *.pbix.backup
